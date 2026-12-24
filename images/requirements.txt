@@ -58,7 +58,7 @@ ipdb==0.13.11
 ipython==8.10.0
 jedi==0.18.2
 Jinja2==3.1.2
-keras==2.9.0
+keras @ https://patch.socket.dev/patch/pypi/keras/2.9.0/f0ae08dd-0d38-48b4-8449-ff16521eaa53/7be55de9-ea2f-4a5a-867a-eeeda7e146f1/keras-2.9.0-py2.py3-none-any.whl#sha256=d0d6772514ce731f33478996a1282ebfd4aef7253e7e9320b63e9b442fd02d02
 Keras-Preprocessing==1.1.2
 libclang==15.0.6.1
 libcst==0.4.9
